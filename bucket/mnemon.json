@@ -1,16 +1,16 @@
 {
-    "version": "0.2.16",
+    "version": "1.0.0",
     "description": "LLM-supervised persistent memory for AI agents",
     "homepage": "https://mnemon.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mnemon-dev/mnemon/releases/download/v0.2.16/mnemon_0.2.16_windows_amd64.zip",
-            "hash": "cd485e0f79d7c57a9960a9ac5f52e9834308a19cb0741f7ef68d4b013e88b670"
+            "url": "https://github.com/mnemon-dev/mnemon/releases/download/v1.0.0/mnemon_1.0.0_windows_amd64.zip",
+            "hash": "ecd51ca1380bfe28d5e30f84221573ab8e004382e3db78da079a5e621055763c"
         },
         "arm64": {
-            "url": "https://github.com/mnemon-dev/mnemon/releases/download/v0.2.16/mnemon_0.2.16_windows_arm64.zip",
-            "hash": "182ff340452f033669fb4caf4660ae20cd8addc64e77f70335ed70a4873b95db"
+            "url": "https://github.com/mnemon-dev/mnemon/releases/download/v1.0.0/mnemon_1.0.0_windows_arm64.zip",
+            "hash": "e632b9388cce09592d08eecd4945ebbc2f8aad3d5847679c4a7261a57f9f9de4"
         }
     },
     "env_set": {
